@@ -109,3 +109,11 @@ sudo dnf install ./CyberDesk_1.0.0_x86_64_lite.rpm
   <img src="./assets/logo-mark.png" width="22" align="absmiddle" alt="CyberDesk Mark" />
   &nbsp;Inside CyberDesk, click the <strong>Customer Care</strong> headset icon in the top-right bar to submit a <strong>Request Feature</strong> or <strong>Update Bugs</strong> report directly, or visit <a href="https://cyber-desk.web.app"><strong>cyber-desk.web.app</strong></a> and <a href="https://github.com/LordJayanta/cyberdesk-releases/releases"><strong>Releases</strong></a>.
 </p>
+
+---
+
+## License & Legal
+
+- **Software License ([`LICENSE`](LICENSE)):** `Copyright (c) 2026 CyberDesk (LordJayanta). All Rights Reserved.` CyberDesk installers are licensed for personal use and commercial workstation service delivery under the CyberDesk End-User Software License; unauthorized redistribution, rebranding, or reverse engineering is prohibited.
+- **Policies:** [Terms of Service](https://cyber-desk.web.app/terms-of-service) • [Privacy Policy](https://cyber-desk.web.app/privacy-policy) • [Refund Policy](https://cyber-desk.web.app/refund-policy)
+- **Third-Party Components:** Includes permissive open-source runtime libraries (`MIT`, `Apache-2.0`, `ISC`).
