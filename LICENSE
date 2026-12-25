@@ -1,0 +1,44 @@
+CyberDesk End-User Software License
+Copyright (c) 2026 CyberDesk (LordJayanta). All Rights Reserved.
+
+1. Grant of License
+CyberDesk grants you a revocable, non-exclusive, non-transferable, worldwide
+license to download, install, and operate official CyberDesk desktop installers
+and updates distributed through this repository or https://cyber-desk.web.app
+for personal use and commercial service delivery at your own workstation,
+cybercafe, CSC center, photo studio, or document shop.
+
+2. Restrictions
+Except as expressly permitted by applicable law or by permissive licenses
+governing third-party open-source components, you may NOT:
+  a) Redistribute, repackage, mirror, sell, rent, lease, or sublicense
+     CyberDesk installers or application binaries without prior written consent;
+  b) Rebrand, modify, decompile, reverse-engineer, or attempt to extract
+     proprietary application logic or internal assets from CyberDesk binaries;
+  c) Circumvent, tamper with, or bypass application access controls, account
+     approval checks, or Pro licensing verification mechanisms.
+
+3. Operator Responsibility
+CyberDesk operates offline-first on your local machine. You are solely
+responsible for all documents, images, identification prints, and records
+processed using CyberDesk, including obtaining customer consent and complying
+with applicable laws and portal requirements.
+
+4. Third-Party Open-Source Components
+CyberDesk desktop installers bundle permissive open-source runtime libraries
+and tools (including MIT, Apache-2.0, and ISC licensed dependencies), whose
+respective copyright notices and license terms remain with their original
+authors.
+
+5. Disclaimer of Warranty & Limitation of Liability
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY ARISING FROM THE USE OF THIS SOFTWARE OR LOCAL DATA LOSS.
+
+6. Additional Terms
+Use of CyberDesk and https://cyber-desk.web.app is also governed by:
+  - Terms of Service: https://cyber-desk.web.app/terms-of-service
+  - Privacy Policy:   https://cyber-desk.web.app/privacy-policy
+  - Refund Policy:    https://cyber-desk.web.app/refund-policy
