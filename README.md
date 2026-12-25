@@ -6,40 +6,71 @@
 
 **Offline-first Windows & Linux workstation for cybercafes, CSC centers, and document shops.**
 
-[![Download Latest Release](https://img.shields.io/badge/Download-Latest%20Release-0b57d0?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/latest)
-[![View All Releases](https://img.shields.io/badge/Releases-Changelog%20%26%20Archive-1f2937?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases)
-[![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20Linux%20(x64)-0284c7?style=for-the-badge)](#system-requirements)
+[![Visit Website](https://img.shields.io/badge/Website-cyber--desk.web.app-0b57d0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cyber-desk.web.app/download)
+[![Latest Version](https://img.shields.io/badge/Latest_Version-v1.0.0-16a34a?style=for-the-badge)](#one-click-downloads-v100)
+[![Platforms](https://img.shields.io/badge/Platforms-Windows_%7C_Linux_(x64)-0284c7?style=for-the-badge)](#system-requirements)
+[![All Releases](https://img.shields.io/badge/Releases-Changelog_%26_Archive-1f2937?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases)
 
 </div>
 
 ---
 
-## Download CyberDesk (Windows & Linux 64-bit)
+## One-Click Downloads (`v1.0.0`)
 
-Open **[Latest Release](https://github.com/LordJayanta/cyberdesk-releases/releases/latest)** and pick the installer that fits your setup:
+Pick your OS and click any **Download** button below to start downloading directly — no need to browse release files!  
+*(Or visit **[cyber-desk.web.app/download](https://cyber-desk.web.app/download)** to auto-detect your OS.)*
 
-| Edition | Windows Files | Linux Files | What's Inside | Best For |
-| :--- | :--- | :--- | :--- | :--- |
-| **Full (Offline)** | `CyberDesk_<version>_x64_full-setup.exe`<br>`CyberDesk_<version>_x64_full.msi` | `CyberDesk_<version>_x64_full.AppImage`<br>`CyberDesk_<version>_amd64_full.deb`<br>`CyberDesk_<version>_x86_64_full.rpm` | Pre-bundles all on-device AI models (background cutout & portrait face-restoration AI) | PCs without reliable internet or instant offline USB installs |
-| **Lite (Online Setup)** | `CyberDesk_<version>_x64_lite-setup.exe`<br>`CyberDesk_<version>_x64_lite.msi` | `CyberDesk_<version>_x64_lite.AppImage`<br>`CyberDesk_<version>_amd64_lite.deb`<br>`CyberDesk_<version>_x86_64_lite.rpm` | Lightweight setup; downloads & caches AI models once on first launch when online | Fast download & easy installation on connected shop PCs |
+- **Lite Setup *(Recommended)*:** Small, fast download (`~27–34 MB`). Automatically downloads & caches on-device AI features once on first launch when online.
+- **Full Offline Setup:** Everything pre-bundled (`~199–295 MB`). Works 100% offline immediately — ideal for PCs without reliable internet or USB installs.
 
-- **Windows:** **`.exe` (`*-setup.exe`)** is recommended for standard setup (supports silent auto-updates); **`.msi`** is for managed setups.
-- **Linux:** **`.AppImage`** runs directly on most distros (`chmod +x` and supports silent auto-updates); **`.deb`** installs on Ubuntu / Debian; **`.rpm`** installs on Fedora / Red Hat / RHEL / Rocky / AlmaLinux.
-- Need an older build or version changelog? Browse **[All Releases](https://github.com/LordJayanta/cyberdesk-releases/releases)**.
+### Windows (`Windows 10 / 11 — 64-bit`)
+
+| Installer | Best For | Lite (Fast Setup) | Full (100% Offline) |
+| :--- | :--- | :--- | :--- |
+| **`.exe` Setup** *(Recommended)* | Standard Windows install (supports silent auto-updates) | [![Download Windows Lite EXE](https://img.shields.io/badge/Download_Lite-.EXE_(29.5_MB)-0b57d0?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.0/CyberDesk_1.0.0_x64_lite-setup.exe) | [![Download Windows Full EXE](https://img.shields.io/badge/Download_Full-.EXE_(203_MB)-0f766e?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.0/CyberDesk_1.0.0_x64_full-setup.exe) |
+| **`.msi` Package** | Managed / enterprise Windows deployments | [![Download Windows Lite MSI](https://img.shields.io/badge/Download_Lite-.MSI_(33.6_MB)-334155?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.0/CyberDesk_1.0.0_x64_lite.msi) | [![Download Windows Full MSI](https://img.shields.io/badge/Download_Full-.MSI_(206_MB)-475569?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.0/CyberDesk_1.0.0_x64_full.msi) |
+
+### Linux (`64-bit / x64`)
+
+| Package | Distro / Best For | Lite (Fast Setup) | Full (100% Offline) |
+| :--- | :--- | :--- | :--- |
+| **`.AppImage`** *(Recommended)* | Universal Linux portable app (supports silent auto-updates) | [![Download Linux Lite AppImage](https://img.shields.io/badge/Download_Lite-.AppImage_(124_MB)-0b57d0?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.0/CyberDesk_1.0.0_x64_lite.AppImage) | [![Download Linux Full AppImage](https://img.shields.io/badge/Download_Full-.AppImage_(295_MB)-0f766e?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.0/CyberDesk_1.0.0_x64_full.AppImage) |
+| **`.deb` Package** | Ubuntu, Debian, Linux Mint, Pop!_OS | [![Download Linux Lite DEB](https://img.shields.io/badge/Download_Lite-.DEB_(27.4_MB)-c2410c?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.0/CyberDesk_1.0.0_amd64_lite.deb) | [![Download Linux Full DEB](https://img.shields.io/badge/Download_Full-.DEB_(199_MB)-9a3412?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.0/CyberDesk_1.0.0_amd64_full.deb) |
+| **`.rpm` Package** | Fedora, Red Hat, RHEL, Rocky, AlmaLinux | [![Download Linux Lite RPM](https://img.shields.io/badge/Download_Lite-.RPM_(27.4_MB)-1d4ed8?style=for-the-badge&logo=fedora&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.0/CyberDesk_1.0.0_x86_64_lite.rpm) | [![Download Linux Full RPM](https://img.shields.io/badge/Download_Full-.RPM_(199_MB)-1e3a8a?style=for-the-badge&logo=fedora&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.0/CyberDesk_1.0.0_x86_64_full.rpm) |
+
+<details>
+<summary><strong>Linux Quick Install Commands (Click to expand)</strong></summary>
+
+```bash
+# Universal AppImage (Lite)
+chmod +x CyberDesk_1.0.0_x64_lite.AppImage && ./CyberDesk_1.0.0_x64_lite.AppImage
+
+# Ubuntu / Debian (.deb)
+sudo apt install ./CyberDesk_1.0.0_amd64_lite.deb
+
+# Fedora / RHEL (.rpm)
+sudo dnf install ./CyberDesk_1.0.0_x86_64_lite.rpm
+```
+
+*(Replace `lite` with `full` if you downloaded the Full Offline package.)*
+
+</details>
+
+> Need an older version or release changelog? Browse **[All Releases](https://github.com/LordJayanta/cyberdesk-releases/releases)**.
 
 ---
 
 ## Included Tools & Editions
 
 ### Free Lite Edition *(Ready to use out of the box)*
-- **PDF Studio (`Alt+6`):** Read multi-page PDFs with thumbnails, plus Edit mode to merge, split, reorder, rotate, delete, compress to KB limits, and export pages.
-- **Document Scanner (`Alt+4`):** Perspective crop, B&W crisp scan / magic color cleanup, flatbed WIA scanning, and multi-page PDF export.
-- **File Converter & Compressor (`Alt+5`):** Convert JPG, PNG, WebP, SVG, and PDF with strict KB size targeting for portal uploads.
+- **PDF Studio (`Alt+6`):** Read multi-page PDFs with thumbnails, plus Edit mode to merge, split, reorder, rotate, delete, compress to strict KB limits, and export pages.
+- **Document Scanner (`Alt+4`):** Perspective crop, B&W crisp scan / magic color cleanup, flatbed WIA scanning (Windows), and multi-page PDF export.
+- **File Converter & Compressor (`Alt+5`):** Convert JPG, PNG, WebP, SVG, and PDF with strict KB size targeting for online portal uploads.
 - **Cashbook & Ledger (`Alt+8`):** Track daily store shift revenue, cash vs. UPI collections, expenses, banking entries, and printable receipts.
 
 ### Pro Edition *(Activated with an approved CyberDesk Pro account)*
-- **Passport Photo Studio (`Alt+1`):** On-device AI cutout, biometric framing guides, `35×45mm` / Visa / PAN presets, and A4 print sheets.
-- **AI Background Remover (`Alt+2`):** Local on-device portrait cutout with transparent PNG export, solid studio backgrounds, and split comparison.
+- **Passport Photo Studio (`Alt+1`):** On-device portrait cutout, biometric framing guides, `35×45mm` / Visa / PAN presets, and A4 print sheets.
+- **AI Background Remover (`Alt+2`):** Local on-device portrait cutout with transparent PNG export, solid studio backgrounds, and before/after split comparison.
 - **Photo Enhancer & 4K Upscale (`Alt+3`):** Sharpen blurry ID photos, restore portraits locally, and upscale resolution offline.
 - **Document Creator Studio (`Alt+7`):** Create A4 assignment front pages, modern PDF resumes/CVs, and biodata sheets.
 
@@ -53,10 +84,10 @@ Open **[Latest Release](https://github.com/LordJayanta/cyberdesk-releases/releas
 ---
 
 ## System Requirements
-- **Windows:** Windows 10 (version 1809+) or Windows 11 (64-bit / `x64`), WebView2 Runtime (built into Windows 11; auto-installed on Windows 10)
-- **Linux:** 64-bit (`x64`) Ubuntu 22.04+ / Debian 12+ / Fedora / Red Hat / RHEL / Arch with WebKitGTK 4.1 (`libwebkit2gtk-4.1-0` / `webkit2gtk4.1`) & FUSE (`libfuse2` / `fuse-libs` for `.AppImage`; Note: hardware flatbed WIA scanner is Windows-only, file import works on Linux)
+- **Windows:** Windows 10 (version 1809+) or Windows 11 (`x64`), WebView2 Runtime (built into Windows 11; auto-installed on Windows 10)
+- **Linux:** 64-bit (`x64`) Ubuntu 22.04+ / Debian 12+ / Fedora / Red Hat / RHEL / Arch with WebKitGTK 4.1 (`libwebkit2gtk-4.1-0` / `webkit2gtk4.1`) & FUSE (`libfuse2` / `fuse-libs` for `.AppImage`; hardware flatbed WIA scanner is Windows-only, file import works on Linux)
 - **RAM:** 4 GB minimum (8 GB+ recommended for local AI photo enhancement and passport cutouts)
-- **Internet:** Optional after setup (Pro accounts require periodic online check-in; Lite builds cache AI models locally once downloaded)
+- **Internet:** Optional after setup (Pro accounts require periodic online check-in; Lite builds cache AI features locally once downloaded)
 
 ---
 
@@ -76,5 +107,5 @@ Open **[Latest Release](https://github.com/LordJayanta/cyberdesk-releases/releas
 
 <p>
   <img src="./assets/logo-mark.png" width="22" align="absmiddle" alt="CyberDesk Mark" />
-  &nbsp;Inside CyberDesk, click the <strong>Customer Care</strong> headset icon in the top-right bar to submit a <strong>Request Feature</strong> or <strong>Update Bugs</strong> report directly, or visit <a href="https://github.com/LordJayanta/cyberdesk-releases/releases"><strong>Releases</strong></a> for updates and release notes.
+  &nbsp;Inside CyberDesk, click the <strong>Customer Care</strong> headset icon in the top-right bar to submit a <strong>Request Feature</strong> or <strong>Update Bugs</strong> report directly, or visit <a href="https://cyber-desk.web.app"><strong>cyber-desk.web.app</strong></a> and <a href="https://github.com/LordJayanta/cyberdesk-releases/releases"><strong>Releases</strong></a>.
 </p>
