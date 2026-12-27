@@ -7,7 +7,7 @@
 **Offline-first Windows & Linux workstation for cybercafes, CSC centers, and document shops.**
 
 [![Visit Website](https://img.shields.io/badge/Website-cyber--desk.web.app-0b57d0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cyber-desk.web.app/download)
-[![Latest Version](https://img.shields.io/badge/Latest_Version-v1.0.0-16a34a?style=for-the-badge)](#one-click-downloads-v100)
+[![Latest Version](https://img.shields.io/badge/Latest_Version-v1.0.1-16a34a?style=for-the-badge)](#one-click-downloads-v101)
 [![Platforms](https://img.shields.io/badge/Platforms-Windows_%7C_Linux_(x64)-0284c7?style=for-the-badge)](#system-requirements)
 [![All Releases](https://img.shields.io/badge/Releases-Changelog_%26_Archive-1f2937?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases)
 
@@ -15,41 +15,41 @@
 
 ---
 
-## One-Click Downloads (`v1.0.0`)
+## One-Click Downloads (`v1.0.1`)
 
 Pick your OS and click any **Download** button below to start downloading directly — no need to browse release files!  
-*(Or visit **[cyber-desk.web.app/download](https://cyber-desk.web.app/download)** to auto-detect your OS.)*
+*(Or visit **[cyber-desk.web.app/download](https://cyber-desk.web.app/download)** to auto-detect your OS & Linux distro.)*
 
-- **Lite Setup *(Recommended)*:** Small, fast download (`~27–34 MB`). Automatically downloads & caches on-device AI features once on first launch when online.
-- **Full Offline Setup:** Everything pre-bundled (`~199–295 MB`). Works 100% offline immediately — ideal for PCs without reliable internet or USB installs.
+- **Lite Setup *(Recommended)*:** Small, fast download (`~27–34 MB`). Starts instantly and sets up on-device AI tools one time when you open them.
+- **Full Offline Setup:** Everything pre-bundled (`~198–296 MB`). Works 100% offline immediately — ideal for PCs without reliable internet or USB installs.
 
 ### Windows (`Windows 10 / 11 — 64-bit`)
 
 | Installer | Best For | Lite (Fast Setup) | Full (100% Offline) |
 | :--- | :--- | :--- | :--- |
-| **`.exe` Setup** *(Recommended)* | Standard Windows install (supports silent auto-updates) | [![Download Windows Lite EXE](https://img.shields.io/badge/Download_Lite-.EXE_(29.5_MB)-0b57d0?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.0/CyberDesk_1.0.0_x64_lite-setup.exe) | [![Download Windows Full EXE](https://img.shields.io/badge/Download_Full-.EXE_(203_MB)-0f766e?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.0/CyberDesk_1.0.0_x64_full-setup.exe) |
-| **`.msi` Package** | Managed / enterprise Windows deployments | [![Download Windows Lite MSI](https://img.shields.io/badge/Download_Lite-.MSI_(33.6_MB)-334155?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.0/CyberDesk_1.0.0_x64_lite.msi) | [![Download Windows Full MSI](https://img.shields.io/badge/Download_Full-.MSI_(206_MB)-475569?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.0/CyberDesk_1.0.0_x64_full.msi) |
+| **`.exe` Setup** *(Recommended)* | Standard Windows install (supports silent auto-updates) | [![Download Windows Lite EXE](https://img.shields.io/badge/Download_Lite-.EXE_(29.6_MB)-0b57d0?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.1/CyberDesk_1.0.1_x64_lite-setup.exe) | [![Download Windows Full EXE](https://img.shields.io/badge/Download_Full-.EXE_(198_MB)-0f766e?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.1/CyberDesk_1.0.1_x64_full-setup.exe) |
+| **`.msi` Package** | Managed / enterprise Windows deployments | [![Download Windows Lite MSI](https://img.shields.io/badge/Download_Lite-.MSI_(33.7_MB)-334155?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.1/CyberDesk_1.0.1_x64_lite.msi) | [![Download Windows Full MSI](https://img.shields.io/badge/Download_Full-.MSI_(206_MB)-475569?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.1/CyberDesk_1.0.1_x64_full.msi) |
 
 ### Linux (`64-bit / x64`)
 
 | Package | Distro / Best For | Lite (Fast Setup) | Full (100% Offline) |
 | :--- | :--- | :--- | :--- |
-| **`.AppImage`** *(Recommended)* | Universal Linux portable app (supports silent auto-updates) | [![Download Linux Lite AppImage](https://img.shields.io/badge/Download_Lite-.AppImage_(124_MB)-0b57d0?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.0/CyberDesk_1.0.0_x64_lite.AppImage) | [![Download Linux Full AppImage](https://img.shields.io/badge/Download_Full-.AppImage_(295_MB)-0f766e?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.0/CyberDesk_1.0.0_x64_full.AppImage) |
-| **`.deb` Package** | Ubuntu, Debian, Linux Mint, Pop!_OS | [![Download Linux Lite DEB](https://img.shields.io/badge/Download_Lite-.DEB_(27.4_MB)-c2410c?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.0/CyberDesk_1.0.0_amd64_lite.deb) | [![Download Linux Full DEB](https://img.shields.io/badge/Download_Full-.DEB_(199_MB)-9a3412?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.0/CyberDesk_1.0.0_amd64_full.deb) |
-| **`.rpm` Package** | Fedora, Red Hat, RHEL, Rocky, AlmaLinux | [![Download Linux Lite RPM](https://img.shields.io/badge/Download_Lite-.RPM_(27.4_MB)-1d4ed8?style=for-the-badge&logo=fedora&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.0/CyberDesk_1.0.0_x86_64_lite.rpm) | [![Download Linux Full RPM](https://img.shields.io/badge/Download_Full-.RPM_(199_MB)-1e3a8a?style=for-the-badge&logo=fedora&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.0/CyberDesk_1.0.0_x86_64_full.rpm) |
+| **`.AppImage`** *(Recommended)* | Universal Linux portable app (supports silent auto-updates) | [![Download Linux Lite AppImage](https://img.shields.io/badge/Download_Lite-.AppImage_(124_MB)-0b57d0?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.1/CyberDesk_1.0.1_x64_lite.AppImage) | [![Download Linux Full AppImage](https://img.shields.io/badge/Download_Full-.AppImage_(296_MB)-0f766e?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.1/CyberDesk_1.0.1_x64_full.AppImage) |
+| **`.deb` Package** | Ubuntu, Debian, Linux Mint, Pop!_OS | [![Download Linux Lite DEB](https://img.shields.io/badge/Download_Lite-.DEB_(27.4_MB)-c2410c?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.1/CyberDesk_1.0.1_amd64_lite.deb) | [![Download Linux Full DEB](https://img.shields.io/badge/Download_Full-.DEB_(200_MB)-9a3412?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.1/CyberDesk_1.0.1_amd64_full.deb) |
+| **`.rpm` Package** | Fedora, Red Hat, RHEL, Rocky, AlmaLinux | [![Download Linux Lite RPM](https://img.shields.io/badge/Download_Lite-.RPM_(27.4_MB)-1d4ed8?style=for-the-badge&logo=fedora&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.1/CyberDesk_1.0.1_x86_64_lite.rpm) | [![Download Linux Full RPM](https://img.shields.io/badge/Download_Full-.RPM_(200_MB)-1e3a8a?style=for-the-badge&logo=fedora&logoColor=white)](https://github.com/LordJayanta/cyberdesk-releases/releases/download/v1.0.1/CyberDesk_1.0.1_x86_64_full.rpm) |
 
 <details>
 <summary><strong>Linux Quick Install Commands (Click to expand)</strong></summary>
 
 ```bash
 # Universal AppImage (Lite)
-chmod +x CyberDesk_1.0.0_x64_lite.AppImage && ./CyberDesk_1.0.0_x64_lite.AppImage
+chmod +x CyberDesk_1.0.1_x64_lite.AppImage && ./CyberDesk_1.0.1_x64_lite.AppImage
 
 # Ubuntu / Debian (.deb)
-sudo apt install ./CyberDesk_1.0.0_amd64_lite.deb
+sudo apt install ./CyberDesk_1.0.1_amd64_lite.deb
 
 # Fedora / RHEL (.rpm)
-sudo dnf install ./CyberDesk_1.0.0_x86_64_lite.rpm
+sudo dnf install ./CyberDesk_1.0.1_x86_64_lite.rpm
 ```
 
 *(Replace `lite` with `full` if you downloaded the Full Offline package.)*
